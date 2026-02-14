@@ -1,0 +1,6 @@
+@ClinicaSantaMaria.API_HostAddress = http://localhost:5069
+
+GET {{ClinicaSantaMaria.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

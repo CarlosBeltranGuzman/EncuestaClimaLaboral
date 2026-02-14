@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Clima Laboral - Clínica Santa María</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f0fdf4; } 
+        
+        .rating-group input[type="radio"] { display: none; }
+        .rating-group label {
+            cursor: pointer;
+            padding: 10px 16px;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+            background-color: #ffffff;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            min-width: 50px;
+            text-align: center;
+            font-weight: 600;
+            color: #64748b;
+        }
+        .rating-group input[type="radio"]:checked + label {
+            background-color: #059669; 
+            color: #ffffff;
+            border-color: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(5, 150, 105, 0.3);
+        }
+        .rating-group label:hover { border-color: #10b981; background-color: #f0fdf4; }
+
+        .question-card { transition: all 0.3s ease; }
+        .error-highlight { border: 2px solid #ef4444 !important; background-color: #fef2f2 !important; animation: shake 0.5s ease-in-out; }
+        @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+    </style>
+    
+    <script type="module">
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('survey-form');
+            const submitButton = document.getElementById('submit-btn');
+            const statusMessage = document.getElementById('status-message');
+            const questionsContainer = document.getElementById('questions-container');
+            const loadingIndicator = document.getElementById('loading-questions');
+
+            // 1. CARGAR AÑO DESDE BASE DE DATOS
+            async function loadConfigYear() {
+                try {
+                    const res = await fetch('https://localhost:7038/api/configuracion/anio');
+                    if(res.ok) {
+                        const data = await res.json();
+                        const badge = document.getElementById('year-badge');
+                        if(badge) badge.textContent = `Encuesta ${data.anio}`;
+                    }
+                } catch(e) { console.log("Usando año por defecto"); }
+            }
+
+            async function fetchQuestions() {
+                try {
+                    const response = await fetch('https://localhost:7038/api/preguntas'); 
+                    if (!response.ok) throw new Error("Error al cargar");
+                    const categories = await response.json();
+                    renderQuestions(categories);
+                    loadingIndicator.style.display = 'none';
+                    form.style.display = 'block';
+                } catch (error) {
+                    loadingIndicator.innerHTML = `<p class="text-red-600 font-bold">❌ Error de conexión con el servidor.</p>`;
+                }
+            }
+
+            function renderQuestions(categories) {
+                questionsContainer.innerHTML = '<p class="text-sm text-emerald-700 italic mb-6 bg-emerald-50 p-3 rounded-lg border-l-4 border-emerald-400">Por favor, califique cada afirmación considerando que 1 es "Totalmente en Desacuerdo" y 5 es "Totalmente de Acuerdo".</p>';
+
+                categories.forEach(category => {
+                    let categoryHtml = `
+                        <div class="mb-10">
+                            <h2 class="text-lg font-bold text-emerald-900 uppercase tracking-wider mb-4 border-b-2 border-emerald-100 pb-2">${category.nombre}</h2>
+                            <div class="space-y-4">`;
+                    
+                    category.preguntas.forEach(question => {
+                        categoryHtml += `
+                            <div class="p-5 bg-white rounded-xl border border-slate-200 shadow-sm question-card" data-question-id="${question.preguntaID}">
+                                <label class="block text-slate-800 font-medium mb-4" id="q-label-${question.preguntaID}">
+                                    ${question.textoPregunta} <span class="text-red-500">*</span>
+                                </label>
+                                <div class="flex justify-between gap-2 rating-group">
+                                    ${[1,2,3,4,5].map(val => `
+                                        <div class="flex-1">
+                                            <input type="radio" id="q-${question.preguntaID}-${val}" name="q-${question.preguntaID}" value="${val}">
+                                            <label for="q-${question.preguntaID}-${val}" class="w-full block">${val}</label>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>`;
+                    });
+                    categoryHtml += `</div></div>`;
+                    questionsContainer.innerHTML += categoryHtml;
+                });
+                submitButton.disabled = false;
+                submitButton.textContent = 'Enviar mis respuestas';
+            }
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                if (!validateForm()) return;
+                submitButton.disabled = true;
+                submitButton.textContent = 'Procesando...';
+
+                const formData = new FormData(form);
+                const responses = [];
+                document.querySelectorAll('.question-card').forEach(card => {
+                    const qId = card.getAttribute('data-question-id');
+                    const val = card.querySelector(`input[name="q-${qId}"]:checked`).value;
+                    responses.push({ PreguntaID: parseInt(qId), ValorRespuesta: parseInt(val) });
+                });
+
+                try {
+                    const res = await fetch('https://localhost:7038/api/enviar_encuesta', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            Departamento: formData.get('department'),
+                            Comentarios: formData.get('comments'),
+                            Respuestas: responses
+                        })
+                    });
+                    if (res.ok) displayStatus("✅ ¡Gracias! Sus respuestas han sido enviadas de forma anónima.", false);
+                    else throw new Error();
+                } catch (e) {
+                    displayStatus("❌ Error al enviar. Por favor intente más tarde.", true);
+                    submitButton.disabled = false;
+                    submitButton.textContent = 'Enviar mis respuestas';
+                }
+            });
+
+            function validateForm() {
+                const dept = document.getElementById('department');
+                if (!dept.value) {
+                    displayStatus("❌ Seleccione su área de trabajo.", true);
+                    dept.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    return false;
+                }
+                const cards = document.querySelectorAll('.question-card');
+                for (let card of cards) {
+                    if (!card.querySelector('input:checked')) {
+                        displayStatus("❌ Falta responder una pregunta obligatoria.", true);
+                        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        card.classList.add('error-highlight');
+                        setTimeout(() => card.classList.remove('error-highlight'), 3000);
+                        return false;
+                    }
+                }
+                return true;
+            }
+
+            function displayStatus(msg, isErr) {
+                statusMessage.textContent = msg;
+                statusMessage.className = `p-4 mb-6 rounded-xl font-bold text-center border-2 transition-all duration-500 ${isErr ? 'bg-red-50 border-red-200 text-red-700' : 'bg-emerald-50 border-emerald-200 text-emerald-700'}`;
+                statusMessage.classList.remove('hidden');
+                if(!isErr) { form.reset(); window.scrollTo({top: 0, behavior: 'smooth'}); }
+            }
+
+            fetchQuestions();
+            loadConfigYear(); 
+        });
+    </script>
+</head>
+<body class="pb-12">
+
+    <header class="bg-white border-b shadow-sm mb-8">
+        <div class="max-w-3xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+                <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                </div>
+                <div class="text-center md:text-left">
+                    <h1 class="text-2xl font-black text-emerald-900 leading-tight">Clínica Santa María SAS</h1>
+                    <p class="text-emerald-600 font-medium text-sm">Gestión del Talento Humano</p>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-3 text-right">
+                <span id="year-badge" class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Cargando...</span>
+                <a href="visor_de_respuestas.html" target="_blank" class="text-emerald-300 hover:text-emerald-700 transition p-1 rounded-md" title="Acceso Administrativo">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-3xl mx-auto px-4">
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200">
+            <div class="bg-gradient-to-r from-emerald-700 to-teal-900 p-8 text-white">
+                <h2 class="text-2xl font-bold mb-2">Encuesta de Clima Laboral</h2>
+                <p class="text-emerald-100 text-sm leading-relaxed">Su participación es voluntaria y totalmente **anónima**.</p>
+            </div>
+
+            <div class="p-6 md:p-10">
+                <div id="status-message" class="hidden"></div>
+
+                <div id="loading-questions" class="flex flex-col items-center py-20">
+                    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-emerald-900 mb-4"></div>
+                    <p class="text-slate-500 font-medium">Cargando formulario seguro...</p>
+                </div>
+
+                <form id="survey-form" class="space-y-8" style="display: none;" novalidate>
+                    <div class="p-6 bg-emerald-50 rounded-2xl border border-emerald-100">
+                        <label for="department" class="block text-emerald-900 font-bold mb-3 italic">1. Identificación del área de trabajo:</label>
+                        <!-- CORREGIDO: Solo las 3 áreas válidas -->
+                        <select id="department" name="department" class="w-full p-4 bg-white border border-emerald-200 rounded-xl focus:ring-4 focus:ring-emerald-100 focus:border-emerald-600 outline-none transition appearance-none">
+                            <option value="" disabled selected>-- Por favor seleccione su área --</option>
+                            <option value="Administrativo">Administrativo</option>
+                            <option value="Asistencial">Asistencial</option>
+                            <option value="Operativo">Operativo</option>
+                        </select>
+                    </div>
+
+                    <div id="questions-container"></div>
+
+                    <div class="pt-6">
+                        <label for="comments" class="block text-slate-700 font-bold mb-3">Comentarios:</label>
+                        <textarea id="comments" name="comments" rows="4" class="w-full p-4 border border-slate-300 rounded-2xl focus:ring-4 focus:ring-emerald-100 focus:border-emerald-600 outline-none transition"></textarea>
+                    </div>
+
+                    <div class="pt-6">
+                        <button type="submit" id="submit-btn" disabled class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-2xl shadow-lg transition transform active:scale-95">
+                            Cargando formulario...
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <footer class="mt-8 text-center text-slate-400 text-xs">
+            © 2026 Clínica Santa María SAS
+        </footer>
+    </div>
+</body>
+</html>

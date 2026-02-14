@@ -1,0 +1,403 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\models\\pregunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\models\\pregunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\models\\usuarioadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\models\\usuarioadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\dtos\\respuestadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\dtos\\respuestadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\dtos\\encuestadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\dtos\\encuestadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\controllers\\configuracioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\controllers\\configuracioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\controllers\\preguntascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\controllers\\preguntascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\controllers\\resultadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\controllers\\resultadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\dtos\\dashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\dtos\\dashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\dtos\\preguntacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\dtos\\preguntacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\controllers\\enviarencuestacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\controllers\\enviarencuestacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\models\\encuestaenviada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\models\\encuestaenviada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\data\\surveydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\data\\surveydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\dtos\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\dtos\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\dtos\\preguntadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\dtos\\preguntadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\models\\respuestadetallada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\models\\respuestadetallada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|c:\\users\\cdbeltrang\\downloads\\encuesta clcsm\\encuesta clcsm\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api\\clinicasantamaria.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8E11D3D7-1212-8480-FC33-6A66F9C72DDB}|ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj|solutionrelative:clinicasantamaria.api\\clinicasantamaria.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 339,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConfiguracionController.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\ConfiguracionController.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Controllers\\ConfiguracionController.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\ConfiguracionController.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Controllers\\ConfiguracionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T07:06:39.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EncuestaDto.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\EncuestaDto.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\DTOs\\EncuestaDto.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\EncuestaDto.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\DTOs\\EncuestaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:27:21.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RespuestaDto.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\RespuestaDto.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\DTOs\\RespuestaDto.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\RespuestaDto.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\DTOs\\RespuestaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:25:38.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\UsuarioAdmin.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Models\\UsuarioAdmin.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\UsuarioAdmin.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Models\\UsuarioAdmin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:09:47.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pregunta.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\Pregunta.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Models\\Pregunta.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\Pregunta.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Models\\Pregunta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:07:06.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PreguntasController.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\PreguntasController.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Controllers\\PreguntasController.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\PreguntasController.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Controllers\\PreguntasController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwIgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:51:45.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\appsettings.Development.json",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T00:48:03.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardDto.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\DashboardDto.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\DTOs\\DashboardDto.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\DashboardDto.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\DTOs\\DashboardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T15:19:32.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResultadosController.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\ResultadosController.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Controllers\\ResultadosController.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\ResultadosController.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Controllers\\ResultadosController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T15:20:35.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EnviarEncuestaController.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\EnviarEncuestaController.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Controllers\\EnviarEncuestaController.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\EnviarEncuestaController.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Controllers\\EnviarEncuestaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:29:04.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:22:49.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PreguntaCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\PreguntaCreateDto.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\DTOs\\PreguntaCreateDto.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\PreguntaCreateDto.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\DTOs\\PreguntaCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:40:45.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAEwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:23:43.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\Categoria.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:04:52.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Program.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Program.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAEUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T00:59:26.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CategoriaDto.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\CategoriaDto.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\DTOs\\CategoriaDto.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\CategoriaDto.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\DTOs\\CategoriaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:44:42.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SurveyDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Data\\SurveyDbContext.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Data\\SurveyDbContext.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Data\\SurveyDbContext.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Data\\SurveyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:12:02.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PreguntaDto.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\PreguntaDto.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\DTOs\\PreguntaDto.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\DTOs\\PreguntaDto.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\DTOs\\PreguntaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:43:39.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\appsettings.json",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T00:42:16.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RespuestaDetallada.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\RespuestaDetallada.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Models\\RespuestaDetallada.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\RespuestaDetallada.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Models\\RespuestaDetallada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:08:49.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EncuestaEnviada.cs",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\EncuestaEnviada.cs",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Models\\EncuestaEnviada.cs",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Models\\EncuestaEnviada.cs",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Models\\EncuestaEnviada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:08:03.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T06:13:46.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClinicaSantaMaria.API",
+              "DocumentMoniker": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj",
+              "RelativeDocumentMoniker": "ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj",
+              "ToolTip": "C:\\Users\\cdbeltrang\\Downloads\\ENCUESTA CLCSM\\ENCUESTA CLCSM\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj",
+              "RelativeToolTip": "ClinicaSantaMaria.API\\ClinicaSantaMaria.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T06:13:38.214Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 61,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

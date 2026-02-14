@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración de Encuesta - Clínica Santa María</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(6, 78, 59, 0.6); align-items: center; justify-content: center; z-index: 50; backdrop-filter: blur(4px); }
+        .modal.active { display: flex; }
+    </style>
+</head>
+<body class="bg-emerald-50/30 min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-emerald-900 text-white shadow-lg sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center space-x-4">
+                    <a href="dashboard_admin.html" class="text-emerald-200 hover:text-white flex items-center gap-1 font-bold transition">
+                        <span>←</span> Volver
+                    </a>
+                    <span class="text-xl font-black uppercase tracking-tight hidden sm:inline">Estructura Encuesta</span>
+                </div>
+                <button id="btn-nueva" class="bg-emerald-500 hover:bg-emerald-400 px-6 py-2 rounded-xl text-sm font-black shadow-lg transition transform active:scale-95 uppercase tracking-wider">
+                    + Nueva Pregunta
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-4 py-8">
+        <!-- Mensaje de Estado (Toast) -->
+        <div id="status-msg" class="hidden mb-6 p-4 rounded-2xl text-center font-bold border-2 shadow-sm transition-all duration-500"></div>
+        
+        <!-- PANEL DE CONFIGURACIÓN DE VIGENCIA (AÑO) -->
+        <div class="bg-white rounded-3xl shadow-sm border border-emerald-100 p-6 mb-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+                <div class="bg-emerald-100 p-3 rounded-2xl text-emerald-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                </div>
+                <div>
+                    <h2 class="text-lg font-black text-emerald-900 uppercase tracking-tight">Vigencia de la Encuesta</h2>
+                    <p class="text-slate-500 text-sm font-medium">Define el año que verán los empleados.</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-2 bg-emerald-50 p-2 rounded-2xl border border-emerald-100">
+                <input type="number" id="config-anio" class="w-24 p-2 bg-white border border-emerald-200 rounded-xl text-center font-black text-lg text-emerald-900 focus:border-emerald-500 outline-none transition" placeholder="2026">
+                <button onclick="saveYear()" class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2.5 rounded-xl font-bold transition shadow-md active:scale-95">
+                    Actualizar
+                </button>
+            </div>
+        </div>
+        <!-- FIN PANEL CONFIGURACIÓN -->
+
+        <!-- Lista de Preguntas -->
+        <div id="content-area" class="space-y-8">
+            <div class="flex justify-center p-20">
+                <div class="animate-spin rounded-full h-12 w-12 border-b-4 border-emerald-900"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal de Edición de Preguntas -->
+    <div id="modal-editor" class="modal">
+        <div class="bg-white rounded-3xl shadow-2xl p-8 w-full max-w-md mx-4 border border-emerald-100 transform transition-all scale-100">
+            <div class="flex justify-between items-center mb-6 border-b border-emerald-50 pb-4">
+                <h2 id="modal-title" class="text-2xl font-black text-emerald-900">Editar Pregunta</h2>
+                <button onclick="closeModal()" class="text-emerald-300 hover:text-emerald-600 transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            
+            <form id="form-pregunta" class="space-y-6">
+                <input type="hidden" id="p-id" value="">
+                <div>
+                    <label class="block text-xs font-black text-emerald-700 uppercase tracking-widest mb-2 ml-1">Categoría Asignada</label>
+                    <select id="p-categoria" class="w-full border-2 border-emerald-50 bg-emerald-50/30 p-4 rounded-2xl focus:border-emerald-500 focus:bg-white outline-none font-bold text-slate-700 transition" required></select>
+                </div>
+                <div>
+                    <label class="block text-xs font-black text-emerald-700 uppercase tracking-widest mb-2 ml-1">Texto de la Afirmación</label>
+                    <textarea id="p-texto" rows="4" class="w-full border-2 border-emerald-50 bg-emerald-50/30 p-4 rounded-2xl focus:border-emerald-500 focus:bg-white outline-none font-medium text-slate-700 transition resize-none" required placeholder="Ej: Me siento motivado en mi puesto..."></textarea>
+                </div>
+                <div class="flex justify-end space-x-3 pt-4 border-t border-emerald-50">
+                    <button type="button" onclick="closeModal()" class="px-6 py-3 bg-slate-100 text-slate-500 rounded-2xl hover:bg-slate-200 font-bold transition">Cancelar</button>
+                    <button type="submit" class="px-6 py-3 bg-emerald-600 text-white rounded-2xl hover:bg-emerald-700 font-black shadow-lg shadow-emerald-100 transition transform active:scale-95">Guardar Cambios</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = 'https://localhost:7038/api/preguntas';
+        const CONFIG_URL = 'https://localhost:7038/api/configuracion'; // Endpoint de Configuración
+        let categoriesCache = [];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Seguridad: Verificar si hay sesión de admin
+            if (!sessionStorage.getItem('adminUser')) { 
+                window.location.replace('visor_de_respuestas.html'); 
+                return; 
+            }
+
+            // Carga inicial
+            loadData();
+            loadCategories();
+            loadCurrentYear(); // Cargar el año actual desde la BD
+
+            // Event Listeners
+            document.getElementById('btn-nueva').addEventListener('click', () => openModal());
+            document.getElementById('form-pregunta').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                await saveQuestion();
+            });
+        });
+
+        // --- LÓGICA DE GESTIÓN DEL AÑO ---
+        async function loadCurrentYear() {
+            try {
+                const res = await fetch(`${CONFIG_URL}/anio`);
+                if(res.ok) {
+                    const data = await res.json();
+                    document.getElementById('config-anio').value = data.anio;
+                }
+            } catch (e) { 
+                console.error("Error cargando año de configuración:", e); 
+                showMsg("⚠️ No se pudo cargar la vigencia actual", true);
+            }
+        }
+
+        window.saveYear = async () => {
+            const anioInput = document.getElementById('config-anio');
+            const anio = anioInput.value;
+            
+            // Validación simple
+            if(!anio || anio.length !== 4 || isNaN(anio)) {
+                return alert("Por favor, ingrese un año válido de 4 dígitos (Ej: 2026).");
+            }
+
+            const btn = document.querySelector('button[onclick="saveYear()"]');
+            const originalText = btn.textContent;
+            btn.disabled = true;
+            btn.textContent = "...";
+
+            try {
+                const res = await fetch(`${CONFIG_URL}/anio`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ Anio: anio })
+                });
+
+                if (res.ok) {
+                    showMsg("✅ Vigencia actualizada correctamente");
+                } else {
+                    throw new Error("Error en la respuesta del servidor");
+                }
+            } catch (e) { 
+                showMsg("❌ Error al guardar la vigencia", true); 
+                console.error(e);
+            } finally {
+                btn.disabled = false;
+                btn.textContent = originalText;
+            }
+        }
+        // --- FIN LÓGICA AÑO ---
+
+        async function loadCategories() {
+            try {
+                const res = await fetch(`${API_URL}/categorias`);
+                categoriesCache = await res.json();
+                document.getElementById('p-categoria').innerHTML = categoriesCache.map(c => `<option value="${c.categoriaID}">${c.nombre}</option>`).join('');
+            } catch (e) { console.error(e); }
+        }
+
+        async function loadData() {
+            const container = document.getElementById('content-area');
+            try {
+                const res = await fetch(API_URL);
+                const data = await res.json();
+                container.innerHTML = '';
+                
+                data.forEach(cat => {
+                    const section = document.createElement('div');
+                    section.className = "bg-white rounded-3xl shadow-sm border border-emerald-50 overflow-hidden mb-6 hover:shadow-md transition-shadow duration-300";
+                    
+                    let html = `
+                        <div class="bg-emerald-900 px-8 py-4 flex justify-between items-center">
+                            <h2 class="text-lg font-black text-white uppercase tracking-tight flex items-center gap-2">
+                                <span class="bg-emerald-700 w-2 h-6 rounded-full"></span>
+                                ${cat.nombre}
+                            </h2>
+                            <span class="text-emerald-300 text-xs font-bold bg-emerald-800 px-3 py-1 rounded-full">${cat.preguntas.length} preguntas</span>
+                        </div>
+                        <ul class="divide-y divide-emerald-50">`;
+                    
+                    cat.preguntas.forEach(p => {
+                        html += `
+                            <li class="px-8 py-5 flex justify-between items-center hover:bg-emerald-50/50 transition group">
+                                <span class="text-slate-700 font-medium leading-relaxed pr-6 group-hover:text-emerald-900 transition-colors">${p.textoPregunta}</span>
+                                <div class="flex gap-3 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity">
+                                    <button onclick="openModal(${p.preguntaID}, '${p.textoPregunta.replace(/'/g, "\\'")}', ${getCatId(cat.nombre)})" 
+                                            class="bg-emerald-100 hover:bg-emerald-200 text-emerald-700 p-2 rounded-lg transition" title="Editar">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                                        </svg>
+                                    </button>
+                                    <button onclick="deleteQuestion(${p.preguntaID})" 
+                                            class="bg-red-50 hover:bg-red-100 text-red-500 p-2 rounded-lg transition" title="Borrar">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </li>`;
+                    });
+                    html += `</ul>`;
+                    section.innerHTML = html;
+                    container.appendChild(section);
+                });
+            } catch (e) { 
+                container.innerHTML = '<div class="text-red-500 font-bold text-center p-10 bg-white rounded-3xl border border-red-100">❌ Error de conexión con la API</div>'; 
+            }
+        }
+
+        function getCatId(name) { const c = categoriesCache.find(x => x.nombre === name); return c ? c.categoriaID : 1; }
+        
+        window.openModal = (id = null, text = '', catId = null) => { 
+            document.getElementById('p-id').value = id || ''; 
+            document.getElementById('p-texto').value = text; 
+            if (catId) document.getElementById('p-categoria').value = catId; 
+            document.getElementById('modal-title').textContent = id ? "Editar Pregunta" : "Nueva Pregunta";
+            document.getElementById('modal-editor').classList.add('active'); 
+        };
+        
+        window.closeModal = () => document.getElementById('modal-editor').classList.remove('active');
+
+        async function saveQuestion() {
+            const id = document.getElementById('p-id').value;
+            const dto = { TextoPregunta: document.getElementById('p-texto').value, CategoriaID: parseInt(document.getElementById('p-categoria').value) };
+            try {
+                const res = await fetch(id ? `${API_URL}/${id}` : API_URL, { 
+                    method: id ? 'PUT' : 'POST', 
+                    headers: { 'Content-Type': 'application/json' }, 
+                    body: JSON.stringify(dto) 
+                });
+                if (res.ok) { 
+                    closeModal(); 
+                    loadData(); 
+                    showMsg(id ? "✅ Pregunta actualizada con éxito" : "✅ Nueva pregunta creada"); 
+                } else {
+                    throw new Error();
+                }
+            } catch (e) { showMsg("❌ Error al guardar cambios", true); }
+        }
+
+        window.deleteQuestion = async (id) => {
+            if (!confirm("¿Confirma que desea eliminar esta pregunta permanentemente?")) return;
+            try {
+                const res = await fetch(`${API_URL}/${id}`, { method: 'DELETE' });
+                if (res.ok) {
+                    showMsg("🗑️ Pregunta eliminada correctamente");
+                    loadData();
+                } else {
+                    const txt = await res.text();
+                    alert("No se pudo borrar: " + txt);
+                }
+            } catch (e) { alert("Error de conexión al intentar borrar"); }
+        }
+
+        function showMsg(m, isErr = false) { 
+            const s = document.getElementById('status-msg'); 
+            s.textContent = m; 
+            s.className = `mb-6 p-4 rounded-2xl text-center font-bold border-2 transition-all transform scale-100 ${isErr ? 'bg-red-50 border-red-200 text-red-700' : 'bg-emerald-50 border-emerald-200 text-emerald-700'}`; 
+            s.classList.remove('hidden'); 
+            setTimeout(() => {
+                s.classList.add('hidden');
+            }, 3000); 
+        }
+    </script>
+</body>
+</html>
